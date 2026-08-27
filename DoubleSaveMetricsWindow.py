@@ -485,18 +485,139 @@ class DoubleSaveMetricsWindow(QDialog):
         
         #measurements
         elements = ['BH', 'MRD1', 'MRD2', 'PFH', 'EA', 'NA', 'ULS', 'CH', 'ID', 'IAH', 'CP', 'LLH']
-        BH = np.array([[self._MeasurementsRight.BrowHeight,self._MeasurementsLeft.BrowHeight,self._MeasurementsDeviation.BrowHeight,self._MeasurementsPercentual.BrowHeight]],dtype=object)
-        MRD1 = np.array([[self._MeasurementsRight.MarginalReflexDistance1, self._MeasurementsLeft.MarginalReflexDistance1,self._MeasurementsDeviation.MarginalReflexDistance1,self._MeasurementsPercentual.MarginalReflexDistance1]], dtype=object)
-        MRD2 = np.array([[self._MeasurementsRight.MarginalReflexDistance2, self._MeasurementsLeft.MarginalReflexDistance2,self._MeasurementsDeviation.MarginalReflexDistance2,self._MeasurementsPercentual.MarginalReflexDistance2]],dtype=object)
-        PFH = np.array([[self._MeasurementsRight.PalpebralFissureHeight, self._MeasurementsLeft.PalpebralFissureHeight,self._MeasurementsDeviation.PalpebralFissureHeight,self._MeasurementsPercentual.PalpebralFissureHeight]],dtype=object)
-        EA = np.array([[self._MeasurementsRight.EyeArea, self._MeasurementsLeft.EyeArea,self._MeasurementsDeviation.EyeArea,self._MeasurementsPercentual.EyeArea]],dtype=object)
-        NA = np.array([[self._MeasurementsRight.NLF_angle, self._MeasurementsLeft.NLF_angle,self._MeasurementsDeviation.NLF_angle,0]],dtype=object)
-        ULS = np.array([[self._MeasurementsRight.UpperLipSlope, self._MeasurementsLeft.UpperLipSlope,self._MeasurementsDeviation.UpperLipSlope,0]],dtype=object)
-        CH = np.array([[self._MeasurementsRight.CommisureHeight, self._MeasurementsLeft.CommisureHeight,self._MeasurementsDeviation.CommisureHeight,0]],dtype=object)
-        ID = np.array([[self._MeasurementsRight.InterlabialDistance, self._MeasurementsLeft.InterlabialDistance,self._MeasurementsDeviation.InterlabialDistance,0]],dtype=object)
-        IAH = np.array([[self._MeasurementsRight.InterlabialArea_of_the_Hemiface,self._MeasurementsLeft.InterlabialArea_of_the_Hemiface,self._MeasurementsDeviation.InterlabialArea_of_the_Hemiface,0]],dtype=object)
-        CP = np.array([[self._MeasurementsRight.CommissurePosition,self._MeasurementsLeft.CommissurePosition,self._MeasurementsDeviation.CommissurePosition,0]],dtype=object)
-        LLH = np.array([[self._MeasurementsRight.LowerLipHeight,self._MeasurementsLeft.LowerLipHeight,self._MeasurementsDeviation.LowerLipHeight,0]],dtype=object)
+
+        BH = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.BrowHeight,
+                    self._MeasurementRightPercentComparison.BrowHeight,
+                    self._MeasurementLeftPercentComparison.BrowHeight,
+                    self._MeasurementLeftPercentComparison.BrowHeight,
+                ]
+            ],
+            dtype=object,
+        )
+        MRD1 = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.MarginalReflexDistance1,
+                    self._MeasurementRightPercentComparison.MarginalReflexDistance1,
+                    self._MeasurementLeftPercentComparison.MarginalReflexDistance1,
+                    self._MeasurementLeftPercentComparison.MarginalReflexDistance1,
+                ]
+            ],
+            dtype=object,
+        )
+        MRD2 = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.MarginalReflexDistance2,
+                    self._MeasurementRightPercentComparison.MarginalReflexDistance2,
+                    self._MeasurementLeftPercentComparison.MarginalReflexDistance2,
+                    self._MeasurementLeftPercentComparison.MarginalReflexDistance2,
+                ]
+            ],
+            dtype=object,
+        )
+        PFH = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.PalpebralFissureHeight,
+                    self._MeasurementRightPercentComparison.PalpebralFissureHeight,
+                    self._MeasurementLeftPercentComparison.PalpebralFissureHeight,
+                    self._MeasurementLeftPercentComparison.PalpebralFissureHeight,
+                ]
+            ],
+            dtype=object,
+        )
+        EA = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.EyeArea,
+                    self._MeasurementRightPercentComparison.EyeArea,
+                    self._MeasurementLeftPercentComparison.EyeArea,
+                    self._MeasurementLeftPercentComparison.EyeArea,
+                ]
+            ],
+            dtype=object,
+        )
+        NA = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.NLF_angle,
+                    0,
+                    self._MeasurementLeftPercentComparison.NLF_angle,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        ULS = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.UpperLipSlope,
+                    0,
+                    self._MeasurementLeftPercentComparison.UpperLipSlope,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        CH = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.CommisureHeight,
+                    0,
+                    self._MeasurementLeftPercentComparison.CommisureHeight,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        ID = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.InterlabialDistance,
+                    0,
+                    self._MeasurementLeftPercentComparison.InterlabialDistance,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        IAH = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.InterlabialArea_of_the_Hemiface,
+                    0,
+                    self._MeasurementLeftPercentComparison.InterlabialArea_of_the_Hemiface,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        CP = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.CommissurePosition,
+                    0,
+                    self._MeasurementLeftPercentComparison.CommissurePosition,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
+        LLH = np.array(
+            [
+                [
+                    self._MeasurementRightComparison.LowerLipHeight,
+                    0,
+                    self._MeasurementLeftPercentComparison.LowerLipHeight,
+                    0,
+                ]
+            ],
+            dtype=object,
+        )
         
         UI = np.array([[self._Identifier.text()]],dtype = object)
         PvsP = np.array([[str(self._PrevsPost.currentText())]],dtype = object)
