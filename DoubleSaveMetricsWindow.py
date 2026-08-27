@@ -491,7 +491,7 @@ class DoubleSaveMetricsWindow(QDialog):
                 [
                     self._MeasurementRightComparison.BrowHeight,
                     self._MeasurementRightPercentComparison.BrowHeight,
-                    self._MeasurementLeftPercentComparison.BrowHeight,
+                    self._MeasurementLeftComparison.BrowHeight,
                     self._MeasurementLeftPercentComparison.BrowHeight,
                 ]
             ],
@@ -502,7 +502,7 @@ class DoubleSaveMetricsWindow(QDialog):
                 [
                     self._MeasurementRightComparison.MarginalReflexDistance1,
                     self._MeasurementRightPercentComparison.MarginalReflexDistance1,
-                    self._MeasurementLeftPercentComparison.MarginalReflexDistance1,
+                    self._MeasurementLeftComparison.MarginalReflexDistance1,
                     self._MeasurementLeftPercentComparison.MarginalReflexDistance1,
                 ]
             ],
@@ -513,7 +513,7 @@ class DoubleSaveMetricsWindow(QDialog):
                 [
                     self._MeasurementRightComparison.MarginalReflexDistance2,
                     self._MeasurementRightPercentComparison.MarginalReflexDistance2,
-                    self._MeasurementLeftPercentComparison.MarginalReflexDistance2,
+                    self._MeasurementLeftComparison.MarginalReflexDistance2,
                     self._MeasurementLeftPercentComparison.MarginalReflexDistance2,
                 ]
             ],
@@ -524,7 +524,7 @@ class DoubleSaveMetricsWindow(QDialog):
                 [
                     self._MeasurementRightComparison.PalpebralFissureHeight,
                     self._MeasurementRightPercentComparison.PalpebralFissureHeight,
-                    self._MeasurementLeftPercentComparison.PalpebralFissureHeight,
+                    self._MeasurementLeftComparison.PalpebralFissureHeight,
                     self._MeasurementLeftPercentComparison.PalpebralFissureHeight,
                 ]
             ],
@@ -535,7 +535,7 @@ class DoubleSaveMetricsWindow(QDialog):
                 [
                     self._MeasurementRightComparison.EyeArea,
                     self._MeasurementRightPercentComparison.EyeArea,
-                    self._MeasurementLeftPercentComparison.EyeArea,
+                    self._MeasurementLeftComparison.EyeArea,
                     self._MeasurementLeftPercentComparison.EyeArea,
                 ]
             ],
@@ -545,9 +545,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.NLF_angle,
-                    0,
+                    self._MeasurementRightPercentComparison.NLF_angle,
+                    self._MeasurementLeftComparison.NLF_angle,
                     self._MeasurementLeftPercentComparison.NLF_angle,
-                    0,
                 ]
             ],
             dtype=object,
@@ -556,9 +556,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.UpperLipSlope,
-                    0,
+                    self._MeasurementRightPercentComparison.UpperLipSlope,
+                    self._MeasurementLeftComparison.UpperLipSlope,
                     self._MeasurementLeftPercentComparison.UpperLipSlope,
-                    0,
                 ]
             ],
             dtype=object,
@@ -567,9 +567,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.CommisureHeight,
-                    0,
+                    self._MeasurementRightPercentComparison.CommisureHeight,
+                    self._MeasurementLeftComparison.CommisureHeight,
                     self._MeasurementLeftPercentComparison.CommisureHeight,
-                    0,
                 ]
             ],
             dtype=object,
@@ -578,9 +578,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.InterlabialDistance,
-                    0,
+                    self._MeasurementRightPercentComparison.InterlabialDistance,
+                    self._MeasurementLeftComparison.InterlabialDistance,
                     self._MeasurementLeftPercentComparison.InterlabialDistance,
-                    0,
                 ]
             ],
             dtype=object,
@@ -589,9 +589,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.InterlabialArea_of_the_Hemiface,
-                    0,
+                    self._MeasurementRightPercentComparison.InterlabialArea_of_the_Hemiface,
+                    self._MeasurementLeftComparison.InterlabialArea_of_the_Hemiface,
                     self._MeasurementLeftPercentComparison.InterlabialArea_of_the_Hemiface,
-                    0,
                 ]
             ],
             dtype=object,
@@ -600,9 +600,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.CommissurePosition,
-                    0,
+                    self._MeasurementRightPercentComparison.CommissurePosition,
+                    self._MeasurementLeftComparison.CommissurePosition,
                     self._MeasurementLeftPercentComparison.CommissurePosition,
-                    0,
                 ]
             ],
             dtype=object,
@@ -611,9 +611,9 @@ class DoubleSaveMetricsWindow(QDialog):
             [
                 [
                     self._MeasurementRightComparison.LowerLipHeight,
-                    0,
+                    self._MeasurementRightPercentComparison.LowerLipHeight,
+                    self._MeasurementLeftComparison.LowerLipHeight,
                     self._MeasurementLeftPercentComparison.LowerLipHeight,
-                    0,
                 ]
             ],
             dtype=object,
